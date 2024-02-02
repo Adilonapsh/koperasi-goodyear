@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\PotonganKoperasiController;
+use App\Http\Controllers\StatusDanaSegarController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -25,4 +27,7 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+
+    Route::resource('status-dana-segar', StatusDanaSegarController::class);
+    Route::resource('potongan-koperasi', PotonganKoperasiController::class);
 });
