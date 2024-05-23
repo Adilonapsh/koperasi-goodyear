@@ -1,12 +1,14 @@
 <?php
 
 use App\Http\Controllers\BarangController;
+use App\Http\Controllers\NewsController;
 use App\Http\Controllers\PlafonKonsumsiController;
 use App\Http\Controllers\PotonganKoperasiController;
 use App\Http\Controllers\SimpananController;
 use App\Http\Controllers\StatusDanaSegarController;
 use App\Http\Controllers\TransaksiKonsumsiController;
 use App\Http\Controllers\UploadHarianController;
+use App\Models\News;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -21,8 +23,9 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    // return view('welcome');
-    return redirect("login");
+    $news = News::orderBy("created_at", "DESC")->limit(5)->get();
+    return view('welcome', compact("news"));
+    // return redirect("login");
 });
 
 Route::middleware([
@@ -41,5 +44,8 @@ Route::middleware([
     Route::resource('barang', BarangController::class);
     Route::resource('simpanan', SimpananController::class);
     Route::resource('upload-harian', UploadHarianController::class);
-    Route::get('faq', function(){return view("faq");})->name("faq");
+    Route::resource('berita', NewsController::class);
+    Route::get('faq', function () {
+        return view("faq");
+    })->name("faq");
 });
