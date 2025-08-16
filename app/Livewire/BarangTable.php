@@ -26,7 +26,7 @@ class BarangTable extends DataTableComponent
                 ->sortable(),
             Column::make("Nama Barang", "nama_barang")
                 ->searchable(function(Builder $query, $searchTerm){
-                    $data = $query->orWhere("nama_barang",'ilike','%'.$searchTerm.'%');
+                    $data = $query->orWhereRaw("LOWER(nama_barang) LIKE LOWER(?)", ['%' . $searchTerm . '%']);
                     return $data;
                 })
                 ->sortable(),

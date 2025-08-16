@@ -7,6 +7,7 @@ use App\Imports\Sheets\SheetsBarang;
 use App\Imports\Sheets\SheetsDeduction;
 use App\Imports\Sheets\SheetsFjkr;
 use App\Imports\Sheets\SheetsFjkrDetail;
+use App\Imports\Sheets\SheetsInviteGroup;
 use App\Imports\Sheets\SheetsSimpanan;
 use Jantinnerezo\LivewireAlert\LivewireAlert;
 use Maatwebsite\Excel\Concerns\SkipsUnknownSheets;
@@ -27,12 +28,13 @@ class UploadHarianImport implements WithMultipleSheets, SkipsUnknownSheets
             'tblFJKRDetail' => new SheetsFjkrDetail(),
             'tblDeduction' => new SheetsDeduction(),
             'tblSimpanan' => new SheetsSimpanan(),
+            'tblInvtGroup' => new SheetsInviteGroup(),
         ];
     }
 
     public function onUnknownSheet($sheetName)
     {
-        info("Sheet {$sheetName} was skipped");
+        // info("Sheet {$sheetName} was skipped");
         // $this->alert('info', 'Sheet ' . $sheetName . ' tidak ditemukan)');
     }
 }

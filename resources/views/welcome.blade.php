@@ -15,20 +15,39 @@
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @vite(['resources/css/app.css', 'resources/js/app.js', 'resources/js/landing.js'])
 
     <style>
         #check-img li::before {
             background-image: '<i class="fa-regular fa-circle-check"></i>';
+        }
+
+        .swiper {
+            height: 1000px;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: auto;
+            transition: filter 1s ease;
+        }
+
+        .swiper-slide:not(.swiper-slide-active) img {
+            /* filter: blur(2px); */
+            filter: brightness(50%);
+        }
+
+        .swiper-pagination-bullet {
+            background-color: #020266;
         }
     </style>
 
 </head>
 
 <body class="antialiased">
-    <nav class="w-screen bg-white border-gray-200 dark:bg-gray-900 fixed ">
+    <nav class="w-screen bg-white border-gray-200 dark:bg-gray-900 fixed z-20">
         <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-            <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <a href="https://kopkargoodyear.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
                 <x-application-logo />
                 <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">
                     {{ env('APP_NAME') }}
@@ -56,10 +75,11 @@
                         <a href="#tentang"
                             class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Tentang</a>
                     </li>
-                    {{-- <li>
-                        <a href="#berita"
-                            class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Berita</a>
-                    </li> --}}
+                    <li>
+                        <a href="#berita-promo"
+                            class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Berita
+                            & Promo</a>
+                    </li>
                     {{-- <li>
                         <a href="#faq"
                             class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">FAQ</a>
@@ -67,6 +87,12 @@
                     <li>
                         <a href="#kontak"
                             class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Kontak</a>
+                    </li>
+                    <li>
+                        <a href="{{ route('login') }}"
+                            class="mx-2 px-5 py-3 rounded-full bg-[#020266] text-white hover:bg-[#f1d51e] transition-all"
+                            data-aos="fade-right" data-aos-delay="200">Masuk <i
+                                class="fa-solid fa-chevron-right ml-2"></i></a>
                     </li>
                 </ul>
             </div>
@@ -84,14 +110,14 @@
                 aktifitas harian.
             </h1>
             <div class="md:block flex flex-col gap-2">
-                <a href="{{ route('login') }}"
+                {{-- <a href="{{ route('login') }}"
                     class="mx-2 px-5 py-3 rounded-full bg-[#020266] text-white hover:bg-[#f1d51e] transition-all"
                     data-aos="fade-right" data-aos-delay="200">Masuk
-                    Sebagai Anggota <i class="fa-solid fa-chevron-right ml-2"></i></a>
-                <a href="{{ route('register') }}"
+                    Sebagai Anggota <i class="fa-solid fa-chevron-right ml-2"></i></a> --}}
+                {{-- <a href="{{ route('register') }}"
                     class="px-5 py-3 rounded-full border border-[#020266] hover:bg-[#020266] hover:text-white transition-all"
                     data-aos="fade-right" data-aos-delay="300">Daftar
-                    Sekarang !</a>
+                    Sekarang !</a> --}}
             </div>
         </div>
     </section>
@@ -102,7 +128,8 @@
                 <h4 class="text-lg text-[#f1d51e] font-bold" data-aos="fade-right" data-aos-delay="100"
                     data-aos-duration="1000">Kenapa Pilih
                     Kami ?</h4>
-                <h2 class="text-7xl text-center lg:text-start lg:text-8xl font-bold" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1000">
+                <h2 class="text-7xl text-center lg:text-start lg:text-8xl font-bold" data-aos="fade-right"
+                    data-aos-delay="200" data-aos-duration="1000">
                     {{ env('APP_NAME') }}</h2>
                 <h2 class="text-lg" data-aos="fade-right" data-aos-delay="300" data-aos-duration="1000">
                     {{ env('APP_NAME') }} mendukung bisnis di
@@ -125,6 +152,23 @@
                     <span>Efisiensi dan Transparansi</span>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="my-10" id="berita-promo">
+        <h1 class="text-5xl font-bold text-center my-10">Berita & Promo</h1>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                @foreach ($news as $item)
+                    <div class="swiper-slide bg-slate-700">
+                        <img src="{{ asset($item->image) }}" alt="">
+                    </div>
+                @endforeach
+            </div>
+            {{-- <div class="swiper-pagination"></div> --}}
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            {{-- <div class="swiper-scrollbar"></div> --}}
         </div>
     </section>
 
@@ -222,7 +266,7 @@
         <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
             <div class="md:flex md:justify-between">
                 <div class="mb-6 md:mb-0">
-                    <a href="https://flowbite.com/" class="flex items-center">
+                    <a href="https://kopkargoodyear.com/" class="flex items-center">
                         <x-application-logo class="" />
                         <span
                             class="self-center mx-2 text-2xl font-semibold whitespace-nowrap dark:text-white">{{ env('APP_NAME') }}</span>
@@ -241,13 +285,15 @@
                         <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow us</h2>
                         <ul class="text-gray-500 dark:text-gray-400 font-medium">
                             <li class="mb-4">
-                                <a href="https://www.facebook.com/profile.php?id=100075901344397" target="_blank" class="hover:underline ">Facebook</a>
+                                <a href="https://www.facebook.com/profile.php?id=100075901344397" target="_blank"
+                                    class="hover:underline ">Facebook</a>
                             </li>
                             <li class="mb-4">
                                 <a href="#" class="hover:underline">Twitter</a>
                             </li>
                             <li class="mb-4">
-                                <a href="https://www.instagram.com/kopkar_goodyear/" target="_blank" class="hover:underline">Instagram</a>
+                                <a href="https://www.instagram.com/kopkar_goodyear/" target="_blank"
+                                    class="hover:underline">Instagram</a>
                             </li>
                         </ul>
                     </div>
@@ -271,7 +317,8 @@
                     Reserved.
                 </span>
                 <div class="flex mt-4 sm:justify-center sm:mt-0">
-                    <a href="https://www.facebook.com/profile.php?id=100075901344397" target="_blank" class="text-gray-500 hover:text-gray-900 dark:hover:text-white">
+                    <a href="https://www.facebook.com/profile.php?id=100075901344397" target="_blank"
+                        class="text-gray-500 hover:text-gray-900 dark:hover:text-white">
                         <i class="fa-brands fa-facebook"></i>
                         <span class="sr-only">Facebook page</span>
                     </a>
@@ -279,7 +326,8 @@
                         <i class="fa-brands fa-x-twitter"></i>
                         <span class="sr-only">Twitter page</span>
                     </a>
-                    <a href="https://www.instagram.com/kopkar_goodyear/" target="_blank" class="text-gray-500 hover:text-gray-900 dark:hover:text-white ms-5">
+                    <a href="https://www.instagram.com/kopkar_goodyear/" target="_blank"
+                        class="text-gray-500 hover:text-gray-900 dark:hover:text-white ms-5">
                         <i class="fa-brands fa-instagram"></i>
                         <span class="sr-only">Intagram page</span>
                     </a>

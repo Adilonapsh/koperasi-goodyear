@@ -17,6 +17,7 @@
                 <div class="mb-3 px-5 lg:p-0">
                     <h1 class="text-4xl">Selamat Datang,</h1>
                     <h4 class="text-2xl font-bold">{{ Auth::user()->name }}.</h4>
+                    <!--<h2 class="text-xl text-red-700">Maaf, Sistem sedang dalam perbaikan.</h2>-->
                 </div>
             </div>
             <div class="bg-gray-50 p-10 rounded-lg shadow-lg">
@@ -83,6 +84,15 @@
                                 <div>
                                     <i class="fa-solid fa-download text-4xl lg:text-5xl"></i>
                                     <p>Update Harian</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="{{ route('users.index') }}" class="hover:shadow-lg transition-all">
+                            <div
+                                class="flex bg-gray-200 py-10 h-[150px] lg:h-[200px] items-center text-center justify-center shadow-lg">
+                                <div>
+                                    <i class="fa-solid fa-users text-4xl lg:text-5xl"></i>
+                                    <p>Users</p>
                                 </div>
                             </div>
                         </a>

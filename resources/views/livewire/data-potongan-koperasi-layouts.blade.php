@@ -110,11 +110,13 @@
             <div>
                 <h5 class="text-2xl mb-2 bg-green-600 text-white py-5 text-center">Daftar Yang Terpotong</h5>
                 <div class="mb-5 px-2">
-                    @if(count($deductionData) === 0)
-                        <p>Tidak ada data pada Bulan {{ \Carbon\Carbon::createFromDate($tahun,$bulan,1)->format("F") }} tahun {{ $tahun }}</p>
+                    @if (count($deductionData) === 0)
+                        <p>Tidak ada data pada Bulan
+                            {{ \Carbon\Carbon::createFromDate($tahun, $bulan, 1)->format('F') }}
+                            tahun {{ $tahun }}</p>
                     @endif
                     @foreach ($deductionData as $groupName => $deduction)
-                        <p class="font-bold mb-2">{{ $deduction[0]->group_id }} {{ $groupName }}</p>
+                        <p class="font-bold mb-2">{{ $deduction[0]->group }} {{ $groupName }}</p>
                         @foreach ($deduction as $item)
                             <div class="px-5">
                                 <table class="w-full text-sm text-left rtl:text-right dark:text-gray-400">
@@ -128,7 +130,8 @@
                                     </tr>
                                     <tr>
                                         <td>Jumlah Potongan</td>
-                                        <td class="text-end">Rp. {{ number_format(($item->interest + $item->principal)) }}</td>
+                                        <td class="text-end">Rp.
+                                            {{ number_format($item->interest + $item->principal) }}</td>
                                     </tr>
                                     <tr>
                                         <td>Saldo</td>
@@ -136,11 +139,16 @@
                                     </tr>
                                     <tr>
                                         <td>Jangka Waktu</td>
-                                        <td class="text-end">Rp. {{ number_format($item->paytime) }}</td>
+                                        <td class="text-end">{{ $item->paytime }}</td>
                                     </tr>
                                     <tr>
                                         <td>Bayar</td>
-                                        <td class="text-end">Rp. {{ number_format($item->repaytime) }}</td>
+                                        <td class="text-end">{{ $item->repaytime }}</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Bulan</td>
+                                        <td class="text-end">
+                                            {{ $item->bulan }}</td>
                                     </tr>
                                 </table>
                             </div>
