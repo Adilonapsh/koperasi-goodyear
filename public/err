@@ -1,0 +1,49 @@
+[19-Mar-2024 10:09:56 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:09:56 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:10:31 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:10:31 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:11:03 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:11:03 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:11:42 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:11:42 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:18:03 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:18:03 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:22:31 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:22:31 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:27:17 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:27:17 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:30:05 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:30:05 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:33:42 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:33:42 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:39:33 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:39:33 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 10:39:38 Asia/Jakarta] PHP Warning:  Unknown: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp//) in Unknown on line 0
+[19-Mar-2024 10:39:38 Asia/Jakarta] PHP Warning:  Unknown: failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:41:57 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:41:57 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:42:59 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:42:59 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:44:07 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:44:07 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:47:11 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:47:11 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:56:17 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:56:17 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:56:17 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:58:12 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:58:12 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:58:12 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 03:59:08 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:59:08 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/www/wwwroot/koperasi.truenapsh.my.id/:/tmp/) in Unknown on line 0
+[19-Mar-2024 03:59:08 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 04:08:38 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/sidikjari/:/home/kopkargo/tmp/) in Unknown on line 0
+[19-Mar-2024 04:08:38 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/sidikjari/:/home/kopkargo/tmp/) in Unknown on line 0
+[19-Mar-2024 04:08:38 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 04:10:34 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/sidikjari/:/home/kopkargo/tmp/) in Unknown on line 0
+[19-Mar-2024 04:10:34 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/sidikjari/:/home/kopkargo/tmp/) in Unknown on line 0
+[19-Mar-2024 04:10:34 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 04:11:38 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/home/kopkargo/public_html/sidikjari/public/index.php) is not within the allowed path(s): (/sidikjari/:/home/kopkargo/tmp//) in Unknown on line 0
+[19-Mar-2024 04:11:38 UTC] PHP Warning:  PHP Request Startup: Failed to open stream: Operation not permitted in Unknown on line 0
+[19-Mar-2024 04:13:26 UTC] PHP Warning:  PHP Request Startup: open_basedir restriction in effect. File(/var/cpanel/php/sessions/ea-php82) is not within the allowed path(s): (/home/kopkargo/public_html/sidikjari/:/home/kopkargo/tmp/) in Unknown on line 0
+

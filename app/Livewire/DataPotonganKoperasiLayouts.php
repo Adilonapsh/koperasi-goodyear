@@ -18,18 +18,20 @@ class DataPotonganKoperasiLayouts extends Component
 
     public function mount()
     {
-        $this->yearAvailable = array_unique(Deduction::with("member","group")->where("cc", Auth::user()->cc)->distinct("tanggal")->get()->map(function($x){
-            return Carbon::parse($x->tanggal)->format("Y");
+        $this->yearAvailable = array_unique(Deduction::with("member", "groups")->where("cc", Auth::user()->cc)->distinct("tgl")->get()->map(function ($x) {
+            return Carbon::parse($x->tgl)->format("Y");
         })->toArray());
     }
 
     public function showTable()
     {
         $this->is_table_loaded = true;
-        $query = Deduction::query()->with("member","group")->where("cc",Auth::user()->cc);
-        ($bulan) ?? $query->whereMonth("tanggal",$this->bulan);
-        ($tahun) ?? $query->whereYear("tanggal",$this->tahun);
-        $this->deductionData = collect($query->get())->groupBy("group.desc");
+        $query = Deduction::query()->with("member", "groups")->where("cc", Auth::user()->cc);
+        ($bulan) ?? $query->whereMonth("tgl", $this->bulan);
+        ($tahun) ?? $query->whereYear("tgl", $this->tahun);
+        $this->deductionData = collect($query->get())->groupBy("groups.desc")->sortBy(function($items) {
+            return $items[0]->group;
+        });
     }
 
 

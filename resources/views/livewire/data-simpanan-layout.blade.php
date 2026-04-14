@@ -10,6 +10,7 @@
                 <option value="Simpanan Perumahan">Simpanan Perumahan</option>
                 <option value="Simpanan Dana Sosial">Simpanan Dana Sosial</option>
                 <option value="Simpanan Pengambilan">Pengambilan</option>
+                <option value="Total Simpanan">Total Simpanan</option>
             </select>
         </div>
         <div class="self-end lg:mb-5 ">
@@ -83,75 +84,123 @@
                 </div>
             </div>
         @endif
-        @if ($is_table_loaded && $data)
+
+        @if ($is_table_loaded && $data && $simpanan != 'Total Simpanan')
             <div class="mb-5">
                 <h5 class="text-2xl mb-2 bg-green-600 text-white py-5 text-center">{{ $simpanan }}</h5>
                 <div class="px-5">
                     <table class="w-full text-sm text-left rtl:text-right dark:text-gray-400">
                         <tr>
                             <td class="">Saldo Awal</td>
-                            <td class="text-end ">Rp. {{ number_format($data["saldo_utama"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['saldo_utama'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Januari</td>
-                            <td class="text-end ">Rp. {{ number_format($data["januari"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['januari'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Februari</td>
-                            <td class="text-end ">Rp. {{ number_format($data["februari"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['februari'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Maret</td>
-                            <td class="text-end ">Rp. {{ number_format($data["maret"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['maret'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">April</td>
-                            <td class="text-end ">Rp. {{ number_format($data["april"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['april'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Mei</td>
-                            <td class="text-end ">Rp. {{ number_format($data["mei"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['mei'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Juni</td>
-                            <td class="text-end ">Rp. {{ number_format($data["juni"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['juni'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Juli</td>
-                            <td class="text-end ">Rp. {{ number_format($data["juli"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['juli'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Agustus</td>
-                            <td class="text-end ">Rp. {{ number_format($data["agustus"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['agustus'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">September</td>
-                            <td class="text-end ">Rp. {{ number_format($data["september"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['september'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Oktober</td>
-                            <td class="text-end ">Rp. {{ number_format($data["oktober"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['oktober'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">November</td>
-                            <td class="text-end ">Rp. {{ number_format($data["november"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['november'], 0) }}</td>
                         </tr>
                         <tr>
                             <td class="">Desember</td>
-                            <td class="text-end ">Rp. {{ number_format($data["desember"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['desember'], 0) }}</td>
                         </tr>
                         <tr class="font-bold">
                             <td class="">Total Tahun Ini</td>
-                            <td class="text-end ">Rp. {{ number_format($data["total_tahun_ini"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['total_tahun_ini'], 0) }}</td>
                         </tr>
                         <tr class="font-bold">
                             <td class="">Total Saldo Awal + Tahun Ini</td>
-                            <td class="text-end ">Rp. {{ number_format($data["total_saldo_awal_tahun_ini"],0) }}</td>
+                            <td class="text-end ">Rp. {{ number_format($data['total_saldo_awal_tahun_ini'], 0) }}</td>
                         </tr>
+                        @if ($simpanan == 'Simpanan Sukarela')
+                            <tr class="font-bold">
+                                <td class="">Total Pengambilan</td>
+                                <td class="text-end ">Rp. {{ number_format($data['total_pengambilan'], 0) }}</td>
+                            </tr>
+                            <tr class="font-bold">
+                                <td class="">Saldo Sukarela</td>
+                                <td class="text-end ">Rp. {{ number_format($data['saldo_sukarela'], 0) }}</td>
+                            </tr>
+                        @endif
                     </table>
                 </div>
                 <div>
-                    <p class="text-sm">Terakhir Update : {{ $data["updated_at"] }}</p>
+                    <p class="text-sm">Terakhir Update : {{ $data['updated_at'] }}</p>
+                </div>
+            </div>
+        @elseif($is_table_loaded && $data && $simpanan == 'Total Simpanan')
+            <div class="mb-5">
+                <h5 class="text-2xl mb-2 bg-green-600 text-white py-5 text-center">{{ $simpanan }}</h5>
+                <div class="px-5">
+                    <table class="w-full text-sm text-left rtl:text-right dark:text-gray-400">
+                        <tr>
+                            <td class="">Simpanan Wajib</td>
+                            <td class="text-end ">Rp. {{ number_format($data['simpanan_wajib'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr>
+                            <td class="">Simpanan Dana Sosial</td>
+                            <td class="text-end ">Rp. {{ number_format($data['simpanan_dana_sosial'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr>
+                            <td class="">Simpanan Perumahan</td>
+                            <td class="text-end ">Rp. {{ number_format($data['simpanan_perumahan'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr>
+                            <td class="">Simpanan Sukarela</td>
+                            <td class="text-end ">Rp. {{ number_format($data['simpanan_sukarela'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr class="font-bold">
+                            <td class="">Total Simpanan</td>
+                            <td class="text-end ">Rp. {{ number_format($data['total_simpanan'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr>
+                            <td class="">Total Pengambilan</td>
+                            <td class="text-end ">Rp. {{ number_format($data['total_pengambilan'] ?? 0, 0) }}</td>
+                        </tr>
+                        <tr class="font-bold">
+                            <td class="">Saldo Simpanan</td>
+                            <td class="text-end ">Rp. {{ number_format($data['saldo_simpanan'] ?? 0, 0) }}</td>
+                        </tr>
+                    </table>
+                    </table>
                 </div>
             </div>
         @else

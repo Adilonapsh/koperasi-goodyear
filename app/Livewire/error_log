@@ -1,0 +1,48 @@
+[28-Nov-2024 04:53:10 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/AnggotaManagement.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/AnggotaManagement.php on line 11
+[28-Nov-2024 04:53:12 UTC] PHP Fatal error:  Uncaught Error: Class "Rappasoft\LaravelLivewireTables\DataTableComponent" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/BarangTable.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/BarangTable.php on line 10
+[28-Nov-2024 04:53:14 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/DataBarangLayouts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/DataBarangLayouts.php on line 7
+[28-Nov-2024 04:53:15 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/DataPlafonKonsumsiLayouts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/DataPlafonKonsumsiLayouts.php on line 7
+[28-Nov-2024 04:53:17 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/DataPotonganKoperasiLayouts.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/DataPotonganKoperasiLayouts.php on line 10
+[28-Nov-2024 04:53:19 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/DataSimpananLayout.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/DataSimpananLayout.php on line 9
+[28-Nov-2024 04:53:21 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/DataTransaksiKonsumsiLayouts.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/DataTransaksiKonsumsiLayouts.php on line 10
+[28-Nov-2024 04:53:22 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/InputBerita.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/InputBerita.php on line 11
+[28-Nov-2024 04:53:24 UTC] PHP Fatal error:  Uncaught Error: Class "Rappasoft\LaravelLivewireTables\DataTableComponent" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/NewsTable.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/NewsTable.php on line 14
+[28-Nov-2024 04:53:26 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/UploadBeritaPromo.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/UploadBeritaPromo.php on line 8
+[28-Nov-2024 04:53:27 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/UploadHarianLayouts.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/UploadHarianLayouts.php on line 13
+[28-Nov-2024 04:53:29 UTC] PHP Fatal error:  Uncaught Error: Class "Rappasoft\LaravelLivewireTables\DataTableComponent" not found in /home/kopkargo/public_html/sidikjari/app/Livewire/UsersTable.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Livewire/UsersTable.php on line 11

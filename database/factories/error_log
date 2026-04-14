@@ -1,0 +1,4 @@
+[28-Nov-2024 04:54:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/kopkargo/public_html/sidikjari/database/factories/UserFactory.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/database/factories/UserFactory.php on line 14

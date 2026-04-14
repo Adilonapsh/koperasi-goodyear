@@ -1,0 +1,4 @@
+[27-Nov-2024 22:47:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/kopkargo/public_html/sidikjari/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/app/Exceptions/Handler.php on line 8

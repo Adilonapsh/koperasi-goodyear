@@ -18,10 +18,10 @@ class Deduction extends Model
 
     protected $fillable = [
         "active",
-        "tanggal",
+        "tgl",
         "cc",
         "bulan",
-        "group_id",
+        "group",
         "principal",
         "interest",
         "original",
@@ -33,17 +33,18 @@ class Deduction extends Model
         "user_id",
     ];
 
-    public function member() : BelongsTo
+    public function member(): BelongsTo
     {
         return $this->belongsTo(User::class, 'cc', 'cc');
     }
 
-    public function group() : HasOne
+    public function groups(): HasOne
     {
-        return $this->hasOne(InviteGroup::class, 'id', 'group_id');
+        return $this->hasOne(InviteGroup::class, 'idgrup', 'group');
     }
 
-    public static function booted(){
+    public static function booted()
+    {
         static::creating(function ($model) {
             $model->user_id = Auth::user()->id;
         });

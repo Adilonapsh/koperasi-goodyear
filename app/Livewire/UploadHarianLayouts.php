@@ -16,7 +16,7 @@ class UploadHarianLayouts extends Component
     use LivewireAlert;
 
     public $file_upload;
-
+    
     public function handleUploads()
     {
         if ($this->file_upload){

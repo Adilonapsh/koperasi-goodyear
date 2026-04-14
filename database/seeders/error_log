@@ -1,0 +1,4 @@
+[28-Nov-2024 04:55:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/kopkargo/public_html/sidikjari/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/kopkargo/public_html/sidikjari/database/seeders/DatabaseSeeder.php on line 8

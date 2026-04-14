@@ -21,7 +21,7 @@ class SheetsAnggota implements ToCollection
                     'name'=> $item[1],
                     'username' => Str::lower(Str::replace(' ', '_', $item[1]) . $item[0]),
                     'email' => Str::lower(Str::replace(' ', '_', $item[1]) . $item[0] . '@admin.com'),
-                    'password' => Hash::make($item[11]),
+                    'password' => ($item[11]) ? Hash::make($item[11]) : Hash::make('password'),
                     'cc' => $item[0],
                     'min_belanja' => $item[2],
                     'maks_ds' => $item[3],
