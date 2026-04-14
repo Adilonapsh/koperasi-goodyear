@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ShuController;
 use App\Http\Controllers\BarangController;
 use App\Http\Controllers\KonfigurasiController;
 use App\Http\Controllers\NewsController;
@@ -39,6 +40,7 @@ Route::middleware([
         return view('dashboard');
     })->name('dashboard');
 
+    Route::resource('shu', ShuController::class);
     Route::resource('users', UsersController::class);
     Route::resource('status-dana-segar', StatusDanaSegarController::class);
     Route::resource('potongan-koperasi', PotonganKoperasiController::class);
